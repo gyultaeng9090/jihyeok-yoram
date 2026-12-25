@@ -486,7 +486,7 @@ const SP={ceo:[[213,118],[300,240],[370,250],[250,250],[135,250],[330,215]],priv
  const MK={j:M.querySelector('.mk.jh'),y:M.querySelector('.mk.yr')};let mt=0,used={};
  function spots(rk){return rk=='SEAT'?SP.seat:SP[IMG[rk]]}
  function place(first){const img=W.dataset.img;let taken=[];['j','y'].forEach(w=>{const pin=W.querySelector(w=='j'?'.pin.jh':'.pin.yr'),rk=pin&&pin.dataset.k,e=MK[w];
-  if(!rk||IMG[rk]!==img){e.hidden=true;return}const a=spots(rk).filter(p=>p!==used[w]&&!taken.includes(p));const rr=window.JY_SR(Math.floor(Date.now()/5000)*31+(w=='j'?1:2)+rk.length*97),p=a[Math.floor(rr()*a.length)]||spots(rk)[0];used[w]=p;taken.push(p);
+  if(!rk||IMG[rk]!==img){e.hidden=true;return}const a=spots(rk).filter(p=>!taken.includes(p));const rr=window.JY_SR(Math.floor(Date.now()/5000)*31+(w=='j'?1:2)+rk.length*97),p=a[Math.floor(rr()*a.length)]||spots(rk)[0];used[w]=p;taken.push(p);
   if(first){e.style.transition='none'}e.style.left=(p[0]/427*100)+'%';e.style.top=(p[1]/293*100)+'%';e.hidden=false;if(first){void e.offsetWidth;e.style.transition=''}})}
  function close(){M.hidden=true;clearInterval(mt)}
 W.querySelectorAll('.rm').forEach(r=>r.addEventListener('click',()=>{sync();open()}));M.querySelector('.rx').addEventListener('click',close);
