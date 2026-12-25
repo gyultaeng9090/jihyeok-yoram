@@ -428,6 +428,13 @@ body:not(.mob) #site .ste.all .sub[data-k=gift] .gi li,body.mob #site .ste.all .
 #site .ste.all .sub[data-k=gift] .gdd{align-items:center!important}
 #site .ste.all .sub[data-k=gift] .gdd>*{line-height:1!important;position:relative}
 #site .ste.all .sub[data-k=gift] .gdd b{top:.2px}
+.rx{padding:1.2px 20px 0}
+body:not(.mob) #story .m p{padding:11.75px 16px 10.25px}
+body.mob #story .m p{padding:9.75px 13px 8.25px}
+#site .hrs b.hid{visibility:hidden}
+body.mob #site .pin{margin-top:-6px;--mx:calc(var(--ox,0px) * 17 / 14)}
+body.mob #site .pin:before{display:none}
+body.mob #site .pin span{left:var(--mx);bottom:auto;top:-7.5px;transform:translateX(-50%);height:15px;line-height:14.25px;padding:.75px 5px 0;border-radius:7.5px;font-size:9.5px;box-shadow:0 0 0 1.5px #fff,0 1px 4px rgba(0,0,0,.25)}
 </style></head><body><div id="stage"><nav class="nav"><b class="logo">JIHYEOK × YORAM</b><div class="tabs"><button data-p="main"><span>메인</span></button><button data-p="jh"><span>하지혁</span></button><button data-p="yr"><span>선요람</span></button><button data-p="story"><span>스토리</span></button><button data-p="site"><span>현장</span></button><button data-p="gal"><span>갤러리</span></button><button data-p="shop"><span>굿즈샵</span></button></div></nav><main><section class="pg" id="main"><div class="card j" data-go="jh"><b class="mono">HJ</b><small>REPRESENTATIVE</small><h5>하지혁</h5><em class="en">HA JIHYEOK</em><p>대표 · 건설<br>“그냥 대표님이라고 부르시죠.”</p><i></i><span class="cn">HJH-0618</span></div>
 <div class="card y" data-go="yr"><div class="yin"><div class="ab" style="inset:0;background:#fffafb;box-shadow:0 22px 44px rgba(80,30,45,.2),0 1px 2px rgba(0,0,0,.08)"></div><svg class="ab" style="inset:0" viewBox="0 0 420 244"><path d="M420 244 m-46 0 a 46 46 0 0 1 46 -46" fill="none" stroke="#c8475d" stroke-width="1.6" opacity="0.9" stroke-linecap="round"/><path d="M420 244 m-74 0 a 74 74 0 0 1 74 -74" fill="none" stroke="#c8475d" stroke-width="1.1" opacity="0.75" stroke-linecap="round"/><path d="M420 244 m-104 0 a 104 104 0 0 1 104 -104" fill="none" stroke="#c8475d" stroke-width="0.8" opacity="0.6" stroke-linecap="round"/><path d="M420 244 m-136 0 a 136 136 0 0 1 136 -136" fill="none" stroke="#c8475d" stroke-width="0.6" opacity="0.5" stroke-linecap="round"/><path d="M420 244 m-170 0 a 170 170 0 0 1 170 -170" fill="none" stroke="#c8475d" stroke-width="0.5" opacity="0.4" stroke-linecap="round"/><path d="M420 244 m-206 0 a 206 206 0 0 1 206 -206" fill="none" stroke="#c8475d" stroke-width="0.4" opacity="0.3" stroke-linecap="round"/></svg><p class="ab " style="left:34px;top:34px;font-family:'Cormorant Garamond','Noto Serif CJK KR',serif;font-size:9.5px;letter-spacing:.32em;color:#b04a5e">MAIN DANCER</p><p class="ab " style="left:32px;top:56px;font-family:'Cormorant Garamond','Noto Serif CJK KR',serif;font-style:italic;font-size:40px;line-height:1;color:#8a3b4b">Sun Yoram</p><p class="ab " style="left:36px;top:106px;font-family:'Noto Serif KR','Noto Serif CJK KR',serif;font-weight:600;font-size:14px;letter-spacing:.45em;color:#4a2530">선요람</p><p class="ab " style="left:34px;bottom:30px;text-align:left;font-size:10.5px;line-height:1.7;color:#6d4757">무용수 · 메인 공연<br>“이건… 제 거예요. 명함.”</p></div></div></section><section class="pg prof jh" id="jh"><div class="slides"><div class="deco a4"><p>PERSONNEL RECORD</p><h3>인 물 이 력 서</h3></div><div class="deco tall"><img src="img/jh_tall.jpg"></div>
 <div class="sl s1"><div class="ph"><img src="img/jh_id.jpg"></div><div class="idb"><p class="en">HA JIHYEOK</p><h2>하지혁</h2><p class="qt">“그걸 내가 어떻게 믿지?”</p><div class="kws"><span class="kw"><span>명확한</span></span><span class="kw"><span>차가움</span></span><span class="kw"><span>직설적</span></span></div><table class="pt"><tr><th>이름</th><td>하지혁</td></tr><tr><th>나이</th><td>34</td></tr><tr><th>성별</th><td>남</td></tr><tr><th>키/몸무게</th><td>193cm / 무거움</td></tr><tr><th>직업</th><td>표면적 건설업 후계<br><small>(사실은 조폭계열)</small></td></tr></table></div></div>
@@ -457,7 +464,7 @@ const TOTAL=40,q=new URLSearchParams(location.search);const t0=window.JY_T0=Date
 const W=document.querySelector('#site .ste'),pins={j:W.querySelector('.pin.jh'),y:W.querySelector('.pin.yr')},ul=W.querySelector('.log');
 function P(){return 100;return q.has('p')?+q.get('p'):Math.min(100,(Date.now()-t0)/60000/TOTAL*100)}
 function hm(t){const d=new Date(t);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
-function put(w,k,off){const c=R[k],e=pins[w];e.style.left=(c[0]/600*100)+'%';e.style.top='calc('+(c[1]/390*100)+'% + 6px)';e.style.setProperty('--ox',off+'px');e.dataset.k=k}
+function put(w,k,off){const c=R[k],e=pins[w];e.style.left=(c[0]/600*100)+'%';e.style.top='calc('+(c[1]/390*100)+'% + 6px)';e.style.setProperty('--ox',off+'px');e.classList.toggle('lf',off<0);e.dataset.k=k}
 function draw(){const p=P(),cs=Math.min(8,Math.floor(p/12.5));W.querySelectorAll('[data-s]').forEach(g=>{const s=+g.dataset.s;g.classList.toggle('done',s<cs);g.classList.toggle('wip',s==cs)});
  W.querySelectorAll('.stg li').forEach(l=>{const i=+l.dataset.i;l.className=i<cs?'done':i==cs?'wip':''});
  W.querySelector('.pb i').style.width=p+'%';W.querySelector('.pct').textContent=Math.floor(p)+'%';W.querySelector('.cur').textContent=cs>=8?'준공 완료':'현재 '+ST[cs];
@@ -492,7 +499,7 @@ const SP={ceo:[[213,118],[300,240],[370,250],[250,250],[135,250],[330,215]],priv
 W.querySelectorAll('.rm').forEach(r=>r.addEventListener('click',()=>{sync();open()}));M.querySelector('.rx').addEventListener('click',close);
 M.addEventListener('click',e=>{if(e.target===M)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!M.hidden)close()});window.addEventListener('resize',()=>{if(!M.hidden)fit()});})()</script><script>(function(){function fitBk(force){document.querySelectorAll('#site .ste.all .bk span').forEach(sp=>{const bk=sp.parentNode;if(!bk.clientWidth)return;const key=bk.clientWidth+'|'+bk.clientHeight+'|'+sp.textContent;if(!force&&sp.dataset.fk===key)return;sp.style.cssText='';bk.style.padding='';let f=parseFloat(getComputedStyle(sp).fontSize),n=0;const over=()=>sp.scrollWidth>sp.clientWidth+0.5||sp.scrollHeight>bk.clientHeight+0.5;
  if(over()){sp.style.whiteSpace='normal';sp.style.wordBreak='keep-all';sp.style.lineHeight='1.1';bk.style.padding='0 1px'}
- while(over()&&f>8&&n<12){f-=.5;n++;sp.style.fontSize=f+'px';sp.style.letterSpacing='-0.05em'}sp.dataset.fk=key})}window.fitBk=fitBk;window.addEventListener('load',()=>setTimeout(()=>fitBk(),300));if(document.fonts)document.fonts.ready.then(()=>fitBk(true));window.addEventListener('resize',()=>fitBk())})()</script><script>(function(){
+ while(over()&&f>8&&n<12){f-=.5;n++;sp.style.fontSize=f+'px';sp.style.letterSpacing='-0.05em'}if(over()){sp.style.visibility='hidden';bk.title=sp.textContent}else bk.removeAttribute('title');sp.dataset.fk=key})}window.fitBk=fitBk;window.addEventListener('load',()=>setTimeout(()=>fitBk(),300));if(document.fonts)document.fonts.ready.then(()=>fitBk(true));window.addEventListener('resize',()=>fitBk())})()</script><script>(function(){
 const API='https://script.google.com/macros/s/AKfycbwXTO5yamg9KL4ZiIdrhoRhEFhHvZL57t37eWXZ7VPEOVw9_eCIAzhrXM1QuIxRAEIF/exec';
 function applyOps(D, ops) {
   D.gal = D.gal || []; D.goods = D.goods || []; D.prof = D.prof || {}; D.pimg = D.pimg || {};
@@ -610,7 +617,7 @@ async function askPw(){const bx=await dialog({title:'편집 비밀번호',html:'
  if(bx){try{sessionStorage.setItem('jy_pw',PW)}catch(e){}return true}return false}
 async function setEdit(on){if(on&&!PW&&!(await askPw()))return;EDIT=on;B.classList.toggle('edit',on);$('span',EDB).textContent=on?'편집 끝':'편집';if(!on){SEL.clear();document.activeElement&&document.activeElement.blur()}renderAll()}
 EDB.onclick=()=>setEdit(!EDIT);
-const _go=window.go;window.go=function(p){const prev=ST.dataset.pg;_go(p);ST.dataset.pg=p;if(p=='site'&&window.fitBk)fitBk();if(p!='gal'){closeLbx();if(SEL.size){SEL.clear();GSIG=''}}if(EDIT&&!['jh','yr','gal','shop'].includes(p))setEdit(false);if(prev!==p)pull()};
+const _go=window.go;window.go=function(p){const prev=ST.dataset.pg;_go(p);ST.dataset.pg=p;if(p=='site'&&window.fitBk)fitBk();if(p!='gal'){closeLbx();if(SEL.size){SEL.clear();GSIG=''}}if(EDIT&&!['jh','yr','gal','shop'].includes(p))setEdit(false);if(prev!==p)pull();if(p=='site')setTimeout(()=>window.JY_HH&&JY_HH(),30)};
 const cur=$('.pg.on');ST.dataset.pg=cur?cur.id:'main';
 /* ---------- profile ---------- */
 const PSEL='.idb .en,.idb h2,.idb .qt,.kw>span,.pt td,.bk ul,.lk .lkt,.ng span>span,.ani';
@@ -723,4 +730,5 @@ function centerIcons(){$$('#site .gi i svg').forEach(s=>{try{const b=s.getBBox()
 const _g2=window.go;window.go=function(p){_g2(p);if(p=='site'&&!$('#site .gi svg[data-c]'))centerIcons()};if(ST.dataset.pg=='site')centerIcons();
 renderAll();pull();
 window.JY_DATA=()=>D;})();
+;(function(){function hh(){const n=document.querySelector('#site .now span');if(!n||!n.offsetWidth)return;const r=n.getBoundingClientRect();document.querySelectorAll('#site .hrs b').forEach(b=>{const q=b.getBoundingClientRect();b.classList.toggle('hid',q.right>r.left-3&&q.left<r.right+3)})}window.JY_HH=hh;setInterval(hh,2000);window.addEventListener('resize',hh);document.addEventListener('click',()=>setTimeout(hh,50));setTimeout(hh,800)})();
 </script></body></html>
